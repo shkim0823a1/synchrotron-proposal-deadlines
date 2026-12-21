@@ -4,4 +4,15 @@ PRODID:-//Synchrotron Proposal Deadlines//
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Synchrotron Proposal Deadlines
+BEGIN:VEVENT
+SUMMARY:[Time not specified] Diamond’s next call for beamtime proposals
+DTSTART;VALUE=DATE:20270407
+DTSTAMP:20261221T050024Z
+UID:event-34247@synchrotron-deadlines
+DESCRIPTION:Local deadline date: 2027-04-07\nTime not specified\nTimezone:
+  Europe/London\nSource: https://lightsources.org/event/diamonds-next-call-
+ for-beamtime-proposals/
+URL:https://lightsources.org/event/diamonds-next-call-for-beamtime-proposa
+ ls/
+END:VEVENT
 END:VCALENDAR
