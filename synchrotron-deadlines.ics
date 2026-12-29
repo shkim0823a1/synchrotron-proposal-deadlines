@@ -5,14 +5,61 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Synchrotron Proposal Deadlines
 BEGIN:VEVENT
-SUMMARY:[Time not specified] Diamond’s next call for beamtime proposals
-DTSTART;VALUE=DATE:20270407
-DTSTAMP:20261221T050024Z
+SUMMARY:NSLS-II 2027-2 proposal deadline
+DTSTART;TZID=Asia/Seoul:20270201T135900
+DTSTAMP:20261229T073410Z
+UID:nsls-ii-2027-2@synchrotron-deadlines
+DESCRIPTION:Local deadline: 2027-01-31T23:59:00-05:00\nKST: 2027-02-01T13:
+ 59:00+09:00\nSource: https://www.bnl.gov/nsls2/userguide/
+URL:https://www.bnl.gov/nsls2/userguide/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ESRF Standard proposal deadline
+DTSTART;TZID=Asia/Seoul:20270302T010000
+DTSTAMP:20261229T073410Z
+UID:esrf-standard-2027-03@synchrotron-deadlines
+DESCRIPTION:Local deadline: 2027-03-01T17:00:00+01:00\nKST: 2027-03-02T01:
+ 00:00+09:00\nSource: https://www.esrf.fr/home/UsersAndScience/Apply-for-be
+ amtime/proposal-types-and-deadlines.html
+URL:https://www.esrf.fr/home/UsersAndScience/Apply-for-beamtime/proposal-t
+ ypes-and-deadlines.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Diamond AP42 proposal deadline
+DTSTART;TZID=Asia/Seoul:20270408T020000
+DTSTAMP:20261229T073410Z
 UID:event-34247@synchrotron-deadlines
-DESCRIPTION:Local deadline date: 2027-04-07\nTime not specified\nTimezone:
-  Europe/London\nSource: https://lightsources.org/event/diamonds-next-call-
- for-beamtime-proposals/
-URL:https://lightsources.org/event/diamonds-next-call-for-beamtime-proposa
- ls/
+DESCRIPTION:Local deadline: 2027-04-07T17:00:00+00:00\nKST: 2027-04-08T02:
+ 00:00+09:00\nSource: https://www.diamond.ac.uk/Users
+URL:https://www.diamond.ac.uk/Users
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NSLS-II 2027-3 proposal deadline
+DTSTART;TZID=Asia/Seoul:20270601T125900
+DTSTAMP:20261229T073410Z
+UID:nsls-ii-2027-3@synchrotron-deadlines
+DESCRIPTION:Local deadline: 2027-05-31T23:59:00-04:00\nKST: 2027-06-01T12:
+ 59:00+09:00\nSource: https://www.bnl.gov/nsls2/userguide/
+URL:https://www.bnl.gov/nsls2/userguide/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Time not specified] ESRF Standard proposal deadline
+DTSTART;VALUE=DATE:20270913
+DTSTAMP:20261229T073410Z
+UID:esrf-standard-2027-09@synchrotron-deadlines
+DESCRIPTION:Local deadline date: 2027-09-13\nTime not specified\nTimezone:
+  Europe/Paris\nSource: https://www.esrf.fr/home/UsersAndScience/Apply-for-
+ beamtime/proposal-types-and-deadlines.html
+URL:https://www.esrf.fr/home/UsersAndScience/Apply-for-beamtime/proposal-t
+ ypes-and-deadlines.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NSLS-II 2028-1 proposal deadline
+DTSTART;TZID=Asia/Seoul:20271001T125900
+DTSTAMP:20261229T073410Z
+UID:nsls-ii-2028-1@synchrotron-deadlines
+DESCRIPTION:Local deadline: 2027-09-30T23:59:00-04:00\nKST: 2027-10-01T12:
+ 59:00+09:00\nSource: https://www.bnl.gov/nsls2/userguide/
+URL:https://www.bnl.gov/nsls2/userguide/
 END:VEVENT
 END:VCALENDAR
