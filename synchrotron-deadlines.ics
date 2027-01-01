@@ -7,7 +7,7 @@ X-WR-CALNAME:Synchrotron Proposal Deadlines
 BEGIN:VEVENT
 SUMMARY:NSLS-II 2027-2 proposal deadline
 DTSTART;TZID=Asia/Seoul:20270201T135900
-DTSTAMP:20261229T073410Z
+DTSTAMP:20270101T050046Z
 UID:nsls-ii-2027-2@synchrotron-deadlines
 DESCRIPTION:Local deadline: 2027-01-31T23:59:00-05:00\nKST: 2027-02-01T13:
  59:00+09:00\nSource: https://www.bnl.gov/nsls2/userguide/
@@ -16,7 +16,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ESRF Standard proposal deadline
 DTSTART;TZID=Asia/Seoul:20270302T010000
-DTSTAMP:20261229T073410Z
+DTSTAMP:20270101T050046Z
 UID:esrf-standard-2027-03@synchrotron-deadlines
 DESCRIPTION:Local deadline: 2027-03-01T17:00:00+01:00\nKST: 2027-03-02T01:
  00:00+09:00\nSource: https://www.esrf.fr/home/UsersAndScience/Apply-for-be
@@ -27,7 +27,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Diamond AP42 proposal deadline
 DTSTART;TZID=Asia/Seoul:20270408T020000
-DTSTAMP:20261229T073410Z
+DTSTAMP:20270101T050046Z
 UID:event-34247@synchrotron-deadlines
 DESCRIPTION:Local deadline: 2027-04-07T17:00:00+00:00\nKST: 2027-04-08T02:
  00:00+09:00\nSource: https://www.diamond.ac.uk/Users
@@ -36,16 +36,26 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NSLS-II 2027-3 proposal deadline
 DTSTART;TZID=Asia/Seoul:20270601T125900
-DTSTAMP:20261229T073410Z
+DTSTAMP:20270101T050046Z
 UID:nsls-ii-2027-3@synchrotron-deadlines
 DESCRIPTION:Local deadline: 2027-05-31T23:59:00-04:00\nKST: 2027-06-01T12:
  59:00+09:00\nSource: https://www.bnl.gov/nsls2/userguide/
 URL:https://www.bnl.gov/nsls2/userguide/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:CLS Call for Proposals
+DTSTART;TZID=Asia/Seoul:20270820T030000
+DTSTAMP:20270101T050046Z
+UID:event-33152-2@synchrotron-deadlines
+DESCRIPTION:Local deadline: 2027-08-19T12:00:00-06:00\nKST: 2027-08-20T03:
+ 00:00+09:00\nSource: https://lightsources.org/event/cls-call-for-proposals
+ -2/
+URL:https://lightsources.org/event/cls-call-for-proposals-2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[Time not specified] ESRF Standard proposal deadline
 DTSTART;VALUE=DATE:20270913
-DTSTAMP:20261229T073410Z
+DTSTAMP:20270101T050046Z
 UID:esrf-standard-2027-09@synchrotron-deadlines
 DESCRIPTION:Local deadline date: 2027-09-13\nTime not specified\nTimezone:
   Europe/Paris\nSource: https://www.esrf.fr/home/UsersAndScience/Apply-for-
@@ -56,7 +66,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NSLS-II 2028-1 proposal deadline
 DTSTART;TZID=Asia/Seoul:20271001T125900
-DTSTAMP:20261229T073410Z
+DTSTAMP:20270101T050046Z
 UID:nsls-ii-2028-1@synchrotron-deadlines
 DESCRIPTION:Local deadline: 2027-09-30T23:59:00-04:00\nKST: 2027-10-01T12:
  59:00+09:00\nSource: https://www.bnl.gov/nsls2/userguide/
